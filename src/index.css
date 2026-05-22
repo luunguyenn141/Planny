@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', 'Segoe UI', -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #262A36;
+  border-radius: 3px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95) translateY(8px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+.view-enter { animation: slideUp 0.22s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.modal-enter { animation: scaleIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.card-lift { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.card-lift:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+.stagger > *:nth-child(1) { animation: slideUp 0.22s cubic-bezier(0.16,1,0.3,1) 40ms both; }
+.stagger > *:nth-child(2) { animation: slideUp 0.22s cubic-bezier(0.16,1,0.3,1) 80ms both; }
+.stagger > *:nth-child(3) { animation: slideUp 0.22s cubic-bezier(0.16,1,0.3,1) 120ms both; }
+.stagger > *:nth-child(4) { animation: slideUp 0.22s cubic-bezier(0.16,1,0.3,1) 160ms both; }
+.stagger > *:nth-child(5) { animation: slideUp 0.22s cubic-bezier(0.16,1,0.3,1) 200ms both; }
+button:active { transform: scale(0.96); transition: transform 0.1s ease; }

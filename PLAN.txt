@@ -1,0 +1,61 @@
+PLANNY — PROJECT ROADMAP
+========================
+Last updated: 2026-05-01
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PHASE 1: Functional Local App  [IN PROGRESS]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Goal: A fully working app that runs locally with real data and AI.
+
+  [DONE]
+  ✓ All 5 views: Dashboard, Calendar, Tasks, Habits, Analytics
+  ✓ Task CRUD: add (multi-day, repeat options, custom time picker), edit, delete
+  ✓ Kanban board (Tasks view) with status drag-free update
+  ✓ Dark / light mode toggle
+  ✓ Collapsible sidebar + right panel with today's schedule
+  ✓ Smooth animations: view transitions, modal entrances, card hover lift, stagger
+
+  [TODO]
+  ☐ Data persistence — save tasks + habits to localStorage (survives page reload)
+  ☐ Habits CRUD — add new habits, toggle daily completion, delete habits
+  ☐ AI input bar — connect to Claude API to create tasks from natural language
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PHASE 2: Cloud Backend
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Goal: Data lives in the cloud, accessible from any device.
+
+  ☐ Supabase project setup (tasks, habits, profiles tables + RLS policies)
+  ☐ User authentication (email/password + Google OAuth via Supabase Auth)
+  ☐ Migrate localStorage data to Supabase on first login
+  ☐ Real-time sync — changes reflect instantly across tabs and devices
+  ☐ Task recurrence engine — auto-generate recurring task instances server-side
+  ☐ User settings page (week start day, default view, notification preferences)
+  ☐ Shared calendars — invite others to view or co-edit a schedule
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PHASE 3: Advanced AI Features
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Goal: Claude makes the scheduler genuinely smart, not just a UI.
+
+  ☐ Conflict detection — warn when new task overlaps existing blocks
+  ☐ Smart time suggestions — "Schedule gym" picks optimal free slot automatically
+  ☐ Natural language editing — "Move Tuesday meeting to Thursday 3pm"
+  ☐ Weekly review — AI-generated summary of productivity, streaks, and insights
+  ☐ Real AI Habit Coach — personalized advice based on actual completion history
+  ☐ Day planner — "Plan my day" fills empty slots with backlog tasks intelligently
+  ☐ Pattern learning — identify most productive hours and suggest scheduling rules
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PHASE 4: Polish & Production
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Goal: Ready for real users on any device.
+
+  ☐ Mobile-responsive layout (phone + tablet breakpoints)
+  ☐ Progressive Web App (PWA) — installable, offline support
+  ☐ Push notifications / browser reminders for upcoming tasks
+  ☐ Drag-and-drop task reordering in Calendar and Tasks views
+  ☐ Export to iCal / Google Calendar
+  ☐ Onboarding flow for new users (empty state + guided first task)
+  ☐ Performance audit — lazy-load views, memoize heavy computations
+  ☐ Accessibility pass (ARIA labels, keyboard navigation, focus traps in modals)
